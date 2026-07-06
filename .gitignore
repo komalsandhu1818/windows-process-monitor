@@ -1,0 +1,11 @@
+build/
+build_mingw/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.csv
+.vs/
+out/
+CMakeFiles/
+CMakeCache.txt
